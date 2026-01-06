@@ -1,0 +1,6404 @@
+{
+  "items": [
+    {
+      "session_id": "s00001",
+      "user_id": "u0164",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-10-25T02:38:21"
+    },
+    {
+      "session_id": "s00002",
+      "user_id": "u0058",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-12-06T00:49:26"
+    },
+    {
+      "session_id": "s00003",
+      "user_id": "u0190",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-11-11T07:08:56"
+    },
+    {
+      "session_id": "s00004",
+      "user_id": "u0009",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-10-23T22:08:21"
+    },
+    {
+      "session_id": "s00005",
+      "user_id": "u0130",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-10-20T15:19:31"
+    },
+    {
+      "session_id": "s00006",
+      "user_id": "u0184",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-11-11T01:33:07"
+    },
+    {
+      "session_id": "s00007",
+      "user_id": "u0057",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-12-18T22:06:34"
+    },
+    {
+      "session_id": "s00008",
+      "user_id": "u0223",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-12-08T02:46:57"
+    },
+    {
+      "session_id": "s00009",
+      "user_id": "u0109",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-10-22T05:43:02"
+    },
+    {
+      "session_id": "s00010",
+      "user_id": "u0246",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-11-07T05:17:41"
+    },
+    {
+      "session_id": "s00011",
+      "user_id": "u0025",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-11-28T22:47:01"
+    },
+    {
+      "session_id": "s00012",
+      "user_id": "u0068",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-11-22T09:30:07"
+    },
+    {
+      "session_id": "s00013",
+      "user_id": "u0032",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-10-29T19:09:17"
+    },
+    {
+      "session_id": "s00014",
+      "user_id": "u0213",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-11-26T09:19:40"
+    },
+    {
+      "session_id": "s00015",
+      "user_id": "u0050",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-12-04T12:51:18"
+    },
+    {
+      "session_id": "s00016",
+      "user_id": "u0059",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-12-24T11:03:11"
+    },
+    {
+      "session_id": "s00017",
+      "user_id": "u0026",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-12-02T01:15:07"
+    },
+    {
+      "session_id": "s00018",
+      "user_id": "u0214",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-11-04T19:50:26"
+    },
+    {
+      "session_id": "s00019",
+      "user_id": "u0054",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-11-29T11:22:41"
+    },
+    {
+      "session_id": "s00020",
+      "user_id": "u0163",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-10-17T04:45:19"
+    },
+    {
+      "session_id": "s00021",
+      "user_id": "u0119",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-10-22T15:44:25"
+    },
+    {
+      "session_id": "s00022",
+      "user_id": "u0176",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-10-23T13:43:14"
+    },
+    {
+      "session_id": "s00023",
+      "user_id": "u0211",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-11-09T06:46:54"
+    },
+    {
+      "session_id": "s00024",
+      "user_id": "u0069",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-12-25T10:05:04"
+    },
+    {
+      "session_id": "s00025",
+      "user_id": "u0184",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-11-08T17:53:20"
+    },
+    {
+      "session_id": "s00026",
+      "user_id": "u0227",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-27T01:12:55"
+    },
+    {
+      "session_id": "s00027",
+      "user_id": "u0036",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-11-22T15:54:29"
+    },
+    {
+      "session_id": "s00028",
+      "user_id": "u0068",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-12-27T12:04:44"
+    },
+    {
+      "session_id": "s00029",
+      "user_id": "u0150",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-10-14T18:20:10"
+    },
+    {
+      "session_id": "s00030",
+      "user_id": "u0131",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-12-23T22:30:54"
+    },
+    {
+      "session_id": "s00031",
+      "user_id": "u0029",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-12-17T05:40:43"
+    },
+    {
+      "session_id": "s00032",
+      "user_id": "u0175",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-11-07T16:34:22"
+    },
+    {
+      "session_id": "s00033",
+      "user_id": "u0098",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-10-25T17:50:14"
+    },
+    {
+      "session_id": "s00034",
+      "user_id": "u0249",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-12-06T09:10:30"
+    },
+    {
+      "session_id": "s00035",
+      "user_id": "u0185",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-12-13T05:40:19"
+    },
+    {
+      "session_id": "s00036",
+      "user_id": "u0069",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-10-29T19:54:17"
+    },
+    {
+      "session_id": "s00037",
+      "user_id": "u0112",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-12-10T10:35:47"
+    },
+    {
+      "session_id": "s00038",
+      "user_id": "u0225",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-12-14T07:30:02"
+    },
+    {
+      "session_id": "s00039",
+      "user_id": "u0046",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-12-22T01:13:54"
+    },
+    {
+      "session_id": "s00040",
+      "user_id": "u0164",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-10-16T04:08:28"
+    },
+    {
+      "session_id": "s00041",
+      "user_id": "u0096",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-12-29T12:14:41"
+    },
+    {
+      "session_id": "s00042",
+      "user_id": "u0001",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-10-03T05:23:02"
+    },
+    {
+      "session_id": "s00043",
+      "user_id": "u0029",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-10-24T13:57:51"
+    },
+    {
+      "session_id": "s00044",
+      "user_id": "u0015",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-10-09T15:35:13"
+    },
+    {
+      "session_id": "s00045",
+      "user_id": "u0188",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-12-14T04:19:53"
+    },
+    {
+      "session_id": "s00046",
+      "user_id": "u0137",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-11-23T17:08:06"
+    },
+    {
+      "session_id": "s00047",
+      "user_id": "u0043",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-11-11T09:58:58"
+    },
+    {
+      "session_id": "s00048",
+      "user_id": "u0247",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-12-09T13:17:29"
+    },
+    {
+      "session_id": "s00049",
+      "user_id": "u0080",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-11-12T20:50:49"
+    },
+    {
+      "session_id": "s00050",
+      "user_id": "u0231",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-10-25T09:39:43"
+    },
+    {
+      "session_id": "s00051",
+      "user_id": "u0058",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-11-27T10:51:31"
+    },
+    {
+      "session_id": "s00052",
+      "user_id": "u0142",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-10-02T00:45:21"
+    },
+    {
+      "session_id": "s00053",
+      "user_id": "u0019",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-10-23T13:28:22"
+    },
+    {
+      "session_id": "s00054",
+      "user_id": "u0018",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-10-08T05:06:34"
+    },
+    {
+      "session_id": "s00055",
+      "user_id": "u0132",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-10-22T03:12:28"
+    },
+    {
+      "session_id": "s00056",
+      "user_id": "u0139",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-11-26T06:40:13"
+    },
+    {
+      "session_id": "s00057",
+      "user_id": "u0122",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-12-18T17:36:15"
+    },
+    {
+      "session_id": "s00058",
+      "user_id": "u0105",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-12-04T07:32:27"
+    },
+    {
+      "session_id": "s00059",
+      "user_id": "u0111",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-11-15T16:14:46"
+    },
+    {
+      "session_id": "s00060",
+      "user_id": "u0222",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-10-07T05:14:15"
+    },
+    {
+      "session_id": "s00061",
+      "user_id": "u0104",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-10-25T11:24:40"
+    },
+    {
+      "session_id": "s00062",
+      "user_id": "u0050",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-10-14T22:38:54"
+    },
+    {
+      "session_id": "s00063",
+      "user_id": "u0109",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-10-25T14:05:28"
+    },
+    {
+      "session_id": "s00064",
+      "user_id": "u0224",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-10-10T20:08:37"
+    },
+    {
+      "session_id": "s00065",
+      "user_id": "u0013",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-10-10T09:19:04"
+    },
+    {
+      "session_id": "s00066",
+      "user_id": "u0238",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-11-17T11:37:33"
+    },
+    {
+      "session_id": "s00067",
+      "user_id": "u0124",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-12-27T22:50:39"
+    },
+    {
+      "session_id": "s00068",
+      "user_id": "u0016",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-11-08T05:44:55"
+    },
+    {
+      "session_id": "s00069",
+      "user_id": "u0068",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-12-07T23:10:33"
+    },
+    {
+      "session_id": "s00070",
+      "user_id": "u0246",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-12-04T14:16:18"
+    },
+    {
+      "session_id": "s00071",
+      "user_id": "u0184",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-30T03:22:45"
+    },
+    {
+      "session_id": "s00072",
+      "user_id": "u0056",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-10-07T06:02:29"
+    },
+    {
+      "session_id": "s00073",
+      "user_id": "u0192",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-11-27T01:13:56"
+    },
+    {
+      "session_id": "s00074",
+      "user_id": "u0123",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-10-16T14:50:41"
+    },
+    {
+      "session_id": "s00075",
+      "user_id": "u0015",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-10-07T23:39:58"
+    },
+    {
+      "session_id": "s00076",
+      "user_id": "u0153",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-11-09T12:51:54"
+    },
+    {
+      "session_id": "s00077",
+      "user_id": "u0031",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-11-28T01:19:48"
+    },
+    {
+      "session_id": "s00078",
+      "user_id": "u0011",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-12-04T03:47:25"
+    },
+    {
+      "session_id": "s00079",
+      "user_id": "u0150",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-12-31T02:01:24"
+    },
+    {
+      "session_id": "s00080",
+      "user_id": "u0067",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-10-24T12:10:42"
+    },
+    {
+      "session_id": "s00081",
+      "user_id": "u0068",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-11-14T17:24:37"
+    },
+    {
+      "session_id": "s00082",
+      "user_id": "u0081",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-11-30T15:24:21"
+    },
+    {
+      "session_id": "s00083",
+      "user_id": "u0145",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-10-22T00:41:07"
+    },
+    {
+      "session_id": "s00084",
+      "user_id": "u0130",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-12-25T20:33:44"
+    },
+    {
+      "session_id": "s00085",
+      "user_id": "u0018",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-10-16T15:34:36"
+    },
+    {
+      "session_id": "s00086",
+      "user_id": "u0113",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-11-29T17:18:44"
+    },
+    {
+      "session_id": "s00087",
+      "user_id": "u0207",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-12-05T04:14:02"
+    },
+    {
+      "session_id": "s00088",
+      "user_id": "u0210",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-12-31T11:51:55"
+    },
+    {
+      "session_id": "s00089",
+      "user_id": "u0225",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-12-26T17:10:51"
+    },
+    {
+      "session_id": "s00090",
+      "user_id": "u0028",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-10-27T18:37:02"
+    },
+    {
+      "session_id": "s00091",
+      "user_id": "u0073",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-10-21T02:24:58"
+    },
+    {
+      "session_id": "s00092",
+      "user_id": "u0176",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-11-19T09:41:18"
+    },
+    {
+      "session_id": "s00093",
+      "user_id": "u0126",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-10-10T07:04:15"
+    },
+    {
+      "session_id": "s00094",
+      "user_id": "u0163",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-10-05T14:43:46"
+    },
+    {
+      "session_id": "s00095",
+      "user_id": "u0001",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-12-02T04:34:54"
+    },
+    {
+      "session_id": "s00096",
+      "user_id": "u0068",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-11-23T21:30:30"
+    },
+    {
+      "session_id": "s00097",
+      "user_id": "u0181",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-10-12T04:41:06"
+    },
+    {
+      "session_id": "s00098",
+      "user_id": "u0020",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-10-04T19:57:05"
+    },
+    {
+      "session_id": "s00099",
+      "user_id": "u0214",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-10-15T17:05:00"
+    },
+    {
+      "session_id": "s00100",
+      "user_id": "u0111",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-11-05T17:41:58"
+    },
+    {
+      "session_id": "s00101",
+      "user_id": "u0231",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-12-06T13:19:50"
+    },
+    {
+      "session_id": "s00102",
+      "user_id": "u0064",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-12-16T01:48:09"
+    },
+    {
+      "session_id": "s00103",
+      "user_id": "u0144",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-12-30T05:11:09"
+    },
+    {
+      "session_id": "s00104",
+      "user_id": "u0239",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-12-17T23:52:18"
+    },
+    {
+      "session_id": "s00105",
+      "user_id": "u0208",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-10-18T17:56:26"
+    },
+    {
+      "session_id": "s00106",
+      "user_id": "u0189",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-12-18T05:20:36"
+    },
+    {
+      "session_id": "s00107",
+      "user_id": "u0172",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-10-27T05:42:08"
+    },
+    {
+      "session_id": "s00108",
+      "user_id": "u0041",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-12-25T00:17:45"
+    },
+    {
+      "session_id": "s00109",
+      "user_id": "u0010",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-12-19T14:47:04"
+    },
+    {
+      "session_id": "s00110",
+      "user_id": "u0236",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-12-19T23:59:18"
+    },
+    {
+      "session_id": "s00111",
+      "user_id": "u0204",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "organic",
+      "session_start": "2025-12-04T09:59:19"
+    },
+    {
+      "session_id": "s00112",
+      "user_id": "u0050",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-12-24T06:05:18"
+    },
+    {
+      "session_id": "s00113",
+      "user_id": "u0018",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-11-09T03:19:05"
+    },
+    {
+      "session_id": "s00114",
+      "user_id": "u0174",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-10-12T12:45:56"
+    },
+    {
+      "session_id": "s00115",
+      "user_id": "u0225",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-10-27T02:34:53"
+    },
+    {
+      "session_id": "s00116",
+      "user_id": "u0010",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-11-03T21:30:33"
+    },
+    {
+      "session_id": "s00117",
+      "user_id": "u0187",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-11-19T23:42:07"
+    },
+    {
+      "session_id": "s00118",
+      "user_id": "u0030",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-10-26T01:32:47"
+    },
+    {
+      "session_id": "s00119",
+      "user_id": "u0012",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-11-20T19:30:07"
+    },
+    {
+      "session_id": "s00120",
+      "user_id": "u0237",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-11-05T16:41:51"
+    },
+    {
+      "session_id": "s00121",
+      "user_id": "u0111",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-11-30T20:03:26"
+    },
+    {
+      "session_id": "s00122",
+      "user_id": "u0081",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-12-10T05:08:56"
+    },
+    {
+      "session_id": "s00123",
+      "user_id": "u0231",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-12-05T01:58:23"
+    },
+    {
+      "session_id": "s00124",
+      "user_id": "u0105",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-11-24T03:52:28"
+    },
+    {
+      "session_id": "s00125",
+      "user_id": "u0033",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-12-06T02:15:54"
+    },
+    {
+      "session_id": "s00126",
+      "user_id": "u0192",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-10-30T13:15:50"
+    },
+    {
+      "session_id": "s00127",
+      "user_id": "u0104",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-10-30T20:04:47"
+    },
+    {
+      "session_id": "s00128",
+      "user_id": "u0074",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-11-29T05:37:26"
+    },
+    {
+      "session_id": "s00129",
+      "user_id": "u0168",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-11-13T06:18:25"
+    },
+    {
+      "session_id": "s00130",
+      "user_id": "u0173",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-12-17T09:32:15"
+    },
+    {
+      "session_id": "s00131",
+      "user_id": "u0231",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "organic",
+      "session_start": "2025-10-28T21:16:12"
+    },
+    {
+      "session_id": "s00132",
+      "user_id": "u0132",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-11-02T21:02:42"
+    },
+    {
+      "session_id": "s00133",
+      "user_id": "u0024",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-10-23T03:27:02"
+    },
+    {
+      "session_id": "s00134",
+      "user_id": "u0207",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "organic",
+      "session_start": "2025-10-05T19:41:08"
+    },
+    {
+      "session_id": "s00135",
+      "user_id": "u0063",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-11-14T13:11:47"
+    },
+    {
+      "session_id": "s00136",
+      "user_id": "u0107",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-12-10T01:52:02"
+    },
+    {
+      "session_id": "s00137",
+      "user_id": "u0179",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-10-25T00:31:29"
+    },
+    {
+      "session_id": "s00138",
+      "user_id": "u0038",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-12-27T00:02:53"
+    },
+    {
+      "session_id": "s00139",
+      "user_id": "u0193",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-10-22T13:56:12"
+    },
+    {
+      "session_id": "s00140",
+      "user_id": "u0046",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-10-06T05:01:02"
+    },
+    {
+      "session_id": "s00141",
+      "user_id": "u0143",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-11-14T15:37:59"
+    },
+    {
+      "session_id": "s00142",
+      "user_id": "u0035",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-11-24T14:23:25"
+    },
+    {
+      "session_id": "s00143",
+      "user_id": "u0153",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-11-29T19:35:00"
+    },
+    {
+      "session_id": "s00144",
+      "user_id": "u0209",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-12-20T23:21:59"
+    },
+    {
+      "session_id": "s00145",
+      "user_id": "u0233",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "referral",
+      "session_start": "2025-12-12T12:50:33"
+    },
+    {
+      "session_id": "s00146",
+      "user_id": "u0221",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-12-13T07:46:00"
+    },
+    {
+      "session_id": "s00147",
+      "user_id": "u0064",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-11-17T09:11:34"
+    },
+    {
+      "session_id": "s00148",
+      "user_id": "u0161",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-10-08T20:32:57"
+    },
+    {
+      "session_id": "s00149",
+      "user_id": "u0183",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-11-02T22:34:53"
+    },
+    {
+      "session_id": "s00150",
+      "user_id": "u0082",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-10-15T23:27:39"
+    },
+    {
+      "session_id": "s00151",
+      "user_id": "u0060",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-12-08T22:04:33"
+    },
+    {
+      "session_id": "s00152",
+      "user_id": "u0055",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-11-02T11:00:34"
+    },
+    {
+      "session_id": "s00153",
+      "user_id": "u0139",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-10-21T09:57:32"
+    },
+    {
+      "session_id": "s00154",
+      "user_id": "u0214",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-12-07T20:41:09"
+    },
+    {
+      "session_id": "s00155",
+      "user_id": "u0006",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-10-01T21:44:19"
+    },
+    {
+      "session_id": "s00156",
+      "user_id": "u0242",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-12-23T04:40:40"
+    },
+    {
+      "session_id": "s00157",
+      "user_id": "u0229",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-12-17T23:49:40"
+    },
+    {
+      "session_id": "s00158",
+      "user_id": "u0155",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-27T19:59:07"
+    },
+    {
+      "session_id": "s00159",
+      "user_id": "u0112",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-11-02T23:14:18"
+    },
+    {
+      "session_id": "s00160",
+      "user_id": "u0172",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-12-10T15:27:53"
+    },
+    {
+      "session_id": "s00161",
+      "user_id": "u0043",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-11-22T04:35:53"
+    },
+    {
+      "session_id": "s00162",
+      "user_id": "u0007",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-12-04T16:54:05"
+    },
+    {
+      "session_id": "s00163",
+      "user_id": "u0007",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-10-14T12:12:09"
+    },
+    {
+      "session_id": "s00164",
+      "user_id": "u0222",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "organic",
+      "session_start": "2025-10-26T14:12:29"
+    },
+    {
+      "session_id": "s00165",
+      "user_id": "u0098",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-11-02T01:36:21"
+    },
+    {
+      "session_id": "s00166",
+      "user_id": "u0087",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-10-25T19:50:06"
+    },
+    {
+      "session_id": "s00167",
+      "user_id": "u0214",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-12-13T01:21:10"
+    },
+    {
+      "session_id": "s00168",
+      "user_id": "u0139",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-12-03T10:56:43"
+    },
+    {
+      "session_id": "s00169",
+      "user_id": "u0018",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-10-25T08:12:42"
+    },
+    {
+      "session_id": "s00170",
+      "user_id": "u0052",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-10-24T11:51:00"
+    },
+    {
+      "session_id": "s00171",
+      "user_id": "u0033",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-11-25T02:08:39"
+    },
+    {
+      "session_id": "s00172",
+      "user_id": "u0243",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-12-14T19:00:07"
+    },
+    {
+      "session_id": "s00173",
+      "user_id": "u0095",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-12-12T22:47:35"
+    },
+    {
+      "session_id": "s00174",
+      "user_id": "u0184",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-10-31T12:46:23"
+    },
+    {
+      "session_id": "s00175",
+      "user_id": "u0028",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-11-26T05:42:13"
+    },
+    {
+      "session_id": "s00176",
+      "user_id": "u0174",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-08T17:05:04"
+    },
+    {
+      "session_id": "s00177",
+      "user_id": "u0152",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-10-11T05:26:50"
+    },
+    {
+      "session_id": "s00178",
+      "user_id": "u0179",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-12-18T13:00:58"
+    },
+    {
+      "session_id": "s00179",
+      "user_id": "u0031",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-11-04T01:02:36"
+    },
+    {
+      "session_id": "s00180",
+      "user_id": "u0137",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-10-08T00:40:51"
+    },
+    {
+      "session_id": "s00181",
+      "user_id": "u0130",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-12-22T19:39:16"
+    },
+    {
+      "session_id": "s00182",
+      "user_id": "u0108",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-11-05T11:57:33"
+    },
+    {
+      "session_id": "s00183",
+      "user_id": "u0163",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-11-12T14:45:30"
+    },
+    {
+      "session_id": "s00184",
+      "user_id": "u0046",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-11-30T03:10:47"
+    },
+    {
+      "session_id": "s00185",
+      "user_id": "u0207",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-11-15T11:14:03"
+    },
+    {
+      "session_id": "s00186",
+      "user_id": "u0112",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-11-01T15:01:26"
+    },
+    {
+      "session_id": "s00187",
+      "user_id": "u0219",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-10-28T09:56:59"
+    },
+    {
+      "session_id": "s00188",
+      "user_id": "u0226",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-11-25T15:50:45"
+    },
+    {
+      "session_id": "s00189",
+      "user_id": "u0157",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-10-04T02:52:33"
+    },
+    {
+      "session_id": "s00190",
+      "user_id": "u0127",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-10-21T22:16:30"
+    },
+    {
+      "session_id": "s00191",
+      "user_id": "u0091",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-12-25T19:17:39"
+    },
+    {
+      "session_id": "s00192",
+      "user_id": "u0153",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-10-02T07:39:13"
+    },
+    {
+      "session_id": "s00193",
+      "user_id": "u0133",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-12-10T05:53:44"
+    },
+    {
+      "session_id": "s00194",
+      "user_id": "u0105",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-12-07T09:14:11"
+    },
+    {
+      "session_id": "s00195",
+      "user_id": "u0122",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-11-13T20:19:20"
+    },
+    {
+      "session_id": "s00196",
+      "user_id": "u0203",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-10-22T20:21:25"
+    },
+    {
+      "session_id": "s00197",
+      "user_id": "u0104",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-12-04T19:08:20"
+    },
+    {
+      "session_id": "s00198",
+      "user_id": "u0149",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-11-21T21:08:15"
+    },
+    {
+      "session_id": "s00199",
+      "user_id": "u0089",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-11-02T10:47:58"
+    },
+    {
+      "session_id": "s00200",
+      "user_id": "u0091",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-10-31T02:29:00"
+    },
+    {
+      "session_id": "s00201",
+      "user_id": "u0065",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-10-31T23:16:48"
+    },
+    {
+      "session_id": "s00202",
+      "user_id": "u0031",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-10-19T22:19:22"
+    },
+    {
+      "session_id": "s00203",
+      "user_id": "u0056",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-12-10T16:24:19"
+    },
+    {
+      "session_id": "s00204",
+      "user_id": "u0151",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-10-11T02:14:34"
+    },
+    {
+      "session_id": "s00205",
+      "user_id": "u0214",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-11-05T08:54:49"
+    },
+    {
+      "session_id": "s00206",
+      "user_id": "u0046",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-10-13T14:57:34"
+    },
+    {
+      "session_id": "s00207",
+      "user_id": "u0071",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-10-29T16:43:39"
+    },
+    {
+      "session_id": "s00208",
+      "user_id": "u0179",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-10-11T07:02:47"
+    },
+    {
+      "session_id": "s00209",
+      "user_id": "u0224",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-11-15T21:46:26"
+    },
+    {
+      "session_id": "s00210",
+      "user_id": "u0123",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-10-06T07:42:59"
+    },
+    {
+      "session_id": "s00211",
+      "user_id": "u0065",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-11-09T05:42:57"
+    },
+    {
+      "session_id": "s00212",
+      "user_id": "u0126",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-10-16T01:32:58"
+    },
+    {
+      "session_id": "s00213",
+      "user_id": "u0039",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-10-25T10:19:36"
+    },
+    {
+      "session_id": "s00214",
+      "user_id": "u0031",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-11-29T04:49:21"
+    },
+    {
+      "session_id": "s00215",
+      "user_id": "u0153",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-11-07T06:20:42"
+    },
+    {
+      "session_id": "s00216",
+      "user_id": "u0116",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-11-11T23:14:45"
+    },
+    {
+      "session_id": "s00217",
+      "user_id": "u0079",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-11-29T12:32:34"
+    },
+    {
+      "session_id": "s00218",
+      "user_id": "u0246",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-12-01T01:33:20"
+    },
+    {
+      "session_id": "s00219",
+      "user_id": "u0055",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-10-16T13:58:10"
+    },
+    {
+      "session_id": "s00220",
+      "user_id": "u0062",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-10-16T12:44:50"
+    },
+    {
+      "session_id": "s00221",
+      "user_id": "u0001",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-11-15T22:58:31"
+    },
+    {
+      "session_id": "s00222",
+      "user_id": "u0075",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-12-08T23:19:35"
+    },
+    {
+      "session_id": "s00223",
+      "user_id": "u0073",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-10-08T05:51:39"
+    },
+    {
+      "session_id": "s00224",
+      "user_id": "u0176",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-12-04T12:40:05"
+    },
+    {
+      "session_id": "s00225",
+      "user_id": "u0206",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-11-23T04:55:20"
+    },
+    {
+      "session_id": "s00226",
+      "user_id": "u0058",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-12-20T14:11:24"
+    },
+    {
+      "session_id": "s00227",
+      "user_id": "u0037",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-12-17T06:57:30"
+    },
+    {
+      "session_id": "s00228",
+      "user_id": "u0079",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-12-29T18:32:03"
+    },
+    {
+      "session_id": "s00229",
+      "user_id": "u0074",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-12-07T04:44:09"
+    },
+    {
+      "session_id": "s00230",
+      "user_id": "u0078",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-11-18T22:11:04"
+    },
+    {
+      "session_id": "s00231",
+      "user_id": "u0139",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-11-28T09:31:35"
+    },
+    {
+      "session_id": "s00232",
+      "user_id": "u0011",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-11-28T22:45:17"
+    },
+    {
+      "session_id": "s00233",
+      "user_id": "u0065",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-12-05T19:13:44"
+    },
+    {
+      "session_id": "s00234",
+      "user_id": "u0215",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-12-14T14:01:15"
+    },
+    {
+      "session_id": "s00235",
+      "user_id": "u0173",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-12-14T10:10:22"
+    },
+    {
+      "session_id": "s00236",
+      "user_id": "u0194",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-12-03T14:07:37"
+    },
+    {
+      "session_id": "s00237",
+      "user_id": "u0114",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-11-12T15:41:08"
+    },
+    {
+      "session_id": "s00238",
+      "user_id": "u0163",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-11-04T02:48:28"
+    },
+    {
+      "session_id": "s00239",
+      "user_id": "u0105",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-12-23T14:39:46"
+    },
+    {
+      "session_id": "s00240",
+      "user_id": "u0042",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-10-29T07:35:46"
+    },
+    {
+      "session_id": "s00241",
+      "user_id": "u0170",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-10-04T21:30:37"
+    },
+    {
+      "session_id": "s00242",
+      "user_id": "u0117",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-11-01T17:16:57"
+    },
+    {
+      "session_id": "s00243",
+      "user_id": "u0030",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-12-20T10:13:10"
+    },
+    {
+      "session_id": "s00244",
+      "user_id": "u0001",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-11-15T04:28:58"
+    },
+    {
+      "session_id": "s00245",
+      "user_id": "u0106",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-11-05T11:00:25"
+    },
+    {
+      "session_id": "s00246",
+      "user_id": "u0160",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-12-14T02:54:22"
+    },
+    {
+      "session_id": "s00247",
+      "user_id": "u0014",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-10-14T01:16:58"
+    },
+    {
+      "session_id": "s00248",
+      "user_id": "u0238",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-10-13T02:56:35"
+    },
+    {
+      "session_id": "s00249",
+      "user_id": "u0008",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-12-09T05:54:49"
+    },
+    {
+      "session_id": "s00250",
+      "user_id": "u0041",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-11-23T22:50:20"
+    },
+    {
+      "session_id": "s00251",
+      "user_id": "u0105",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "organic",
+      "session_start": "2025-11-15T03:15:05"
+    },
+    {
+      "session_id": "s00252",
+      "user_id": "u0243",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-11-18T17:17:56"
+    },
+    {
+      "session_id": "s00253",
+      "user_id": "u0239",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-12-08T19:43:41"
+    },
+    {
+      "session_id": "s00254",
+      "user_id": "u0070",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-11-16T04:21:06"
+    },
+    {
+      "session_id": "s00255",
+      "user_id": "u0063",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-11-07T13:49:12"
+    },
+    {
+      "session_id": "s00256",
+      "user_id": "u0049",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-12-24T05:19:43"
+    },
+    {
+      "session_id": "s00257",
+      "user_id": "u0018",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-11-03T07:58:00"
+    },
+    {
+      "session_id": "s00258",
+      "user_id": "u0240",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-10-28T19:03:45"
+    },
+    {
+      "session_id": "s00259",
+      "user_id": "u0186",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-11-26T15:19:09"
+    },
+    {
+      "session_id": "s00260",
+      "user_id": "u0169",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-11-13T16:31:51"
+    },
+    {
+      "session_id": "s00261",
+      "user_id": "u0138",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-11-23T22:03:38"
+    },
+    {
+      "session_id": "s00262",
+      "user_id": "u0196",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-12-30T21:42:11"
+    },
+    {
+      "session_id": "s00263",
+      "user_id": "u0083",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-11-25T20:23:06"
+    },
+    {
+      "session_id": "s00264",
+      "user_id": "u0099",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-10-05T13:42:20"
+    },
+    {
+      "session_id": "s00265",
+      "user_id": "u0082",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-11-07T19:37:43"
+    },
+    {
+      "session_id": "s00266",
+      "user_id": "u0170",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-10-04T22:15:43"
+    },
+    {
+      "session_id": "s00267",
+      "user_id": "u0033",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-12-24T18:32:55"
+    },
+    {
+      "session_id": "s00268",
+      "user_id": "u0026",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-12-28T17:28:58"
+    },
+    {
+      "session_id": "s00269",
+      "user_id": "u0117",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-11-10T03:19:09"
+    },
+    {
+      "session_id": "s00270",
+      "user_id": "u0223",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "organic",
+      "session_start": "2025-11-15T21:59:32"
+    },
+    {
+      "session_id": "s00271",
+      "user_id": "u0201",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-12-07T14:07:07"
+    },
+    {
+      "session_id": "s00272",
+      "user_id": "u0102",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-12-23T02:05:57"
+    },
+    {
+      "session_id": "s00273",
+      "user_id": "u0173",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-12-01T04:32:52"
+    },
+    {
+      "session_id": "s00274",
+      "user_id": "u0184",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-10-04T19:39:03"
+    },
+    {
+      "session_id": "s00275",
+      "user_id": "u0159",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-10-23T10:04:53"
+    },
+    {
+      "session_id": "s00276",
+      "user_id": "u0192",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-12-14T03:47:23"
+    },
+    {
+      "session_id": "s00277",
+      "user_id": "u0163",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-11-13T09:50:45"
+    },
+    {
+      "session_id": "s00278",
+      "user_id": "u0043",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-10-05T19:10:00"
+    },
+    {
+      "session_id": "s00279",
+      "user_id": "u0084",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-11-06T17:26:34"
+    },
+    {
+      "session_id": "s00280",
+      "user_id": "u0111",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-11-10T08:09:00"
+    },
+    {
+      "session_id": "s00281",
+      "user_id": "u0145",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-10-17T20:05:26"
+    },
+    {
+      "session_id": "s00282",
+      "user_id": "u0045",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-11-30T12:01:47"
+    },
+    {
+      "session_id": "s00283",
+      "user_id": "u0175",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-10-15T05:29:18"
+    },
+    {
+      "session_id": "s00284",
+      "user_id": "u0060",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-11-14T22:52:36"
+    },
+    {
+      "session_id": "s00285",
+      "user_id": "u0066",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-12-27T19:58:12"
+    },
+    {
+      "session_id": "s00286",
+      "user_id": "u0074",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-10-08T12:06:38"
+    },
+    {
+      "session_id": "s00287",
+      "user_id": "u0114",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-12-02T08:50:06"
+    },
+    {
+      "session_id": "s00288",
+      "user_id": "u0247",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-11-14T16:30:16"
+    },
+    {
+      "session_id": "s00289",
+      "user_id": "u0217",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-12-23T04:24:56"
+    },
+    {
+      "session_id": "s00290",
+      "user_id": "u0124",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-11-25T20:40:35"
+    },
+    {
+      "session_id": "s00291",
+      "user_id": "u0092",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-10-03T11:07:22"
+    },
+    {
+      "session_id": "s00292",
+      "user_id": "u0213",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-10-02T02:52:10"
+    },
+    {
+      "session_id": "s00293",
+      "user_id": "u0145",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-12-28T17:53:28"
+    },
+    {
+      "session_id": "s00294",
+      "user_id": "u0156",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-12-15T15:36:26"
+    },
+    {
+      "session_id": "s00295",
+      "user_id": "u0205",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-10-22T14:19:03"
+    },
+    {
+      "session_id": "s00296",
+      "user_id": "u0163",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-12-06T03:18:20"
+    },
+    {
+      "session_id": "s00297",
+      "user_id": "u0194",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-12-01T07:55:27"
+    },
+    {
+      "session_id": "s00298",
+      "user_id": "u0025",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-10-31T07:51:56"
+    },
+    {
+      "session_id": "s00299",
+      "user_id": "u0202",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-11-05T18:11:17"
+    },
+    {
+      "session_id": "s00300",
+      "user_id": "u0188",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-11-02T01:18:38"
+    },
+    {
+      "session_id": "s00301",
+      "user_id": "u0192",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-14T03:57:16"
+    },
+    {
+      "session_id": "s00302",
+      "user_id": "u0202",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-11-19T01:15:59"
+    },
+    {
+      "session_id": "s00303",
+      "user_id": "u0234",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-10-26T06:47:01"
+    },
+    {
+      "session_id": "s00304",
+      "user_id": "u0234",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-12-12T19:36:33"
+    },
+    {
+      "session_id": "s00305",
+      "user_id": "u0223",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-11-15T19:17:28"
+    },
+    {
+      "session_id": "s00306",
+      "user_id": "u0247",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-12-23T20:16:22"
+    },
+    {
+      "session_id": "s00307",
+      "user_id": "u0174",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-12-22T10:43:38"
+    },
+    {
+      "session_id": "s00308",
+      "user_id": "u0206",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-12-17T02:25:21"
+    },
+    {
+      "session_id": "s00309",
+      "user_id": "u0102",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-10-13T07:58:57"
+    },
+    {
+      "session_id": "s00310",
+      "user_id": "u0117",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-11-27T02:07:25"
+    },
+    {
+      "session_id": "s00311",
+      "user_id": "u0098",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-12-05T20:28:59"
+    },
+    {
+      "session_id": "s00312",
+      "user_id": "u0060",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-12-26T04:24:59"
+    },
+    {
+      "session_id": "s00313",
+      "user_id": "u0242",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-10-22T19:49:22"
+    },
+    {
+      "session_id": "s00314",
+      "user_id": "u0166",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-12-28T15:01:36"
+    },
+    {
+      "session_id": "s00315",
+      "user_id": "u0180",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-10-12T15:52:28"
+    },
+    {
+      "session_id": "s00316",
+      "user_id": "u0036",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-11-18T03:53:54"
+    },
+    {
+      "session_id": "s00317",
+      "user_id": "u0030",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-10-14T12:07:12"
+    },
+    {
+      "session_id": "s00318",
+      "user_id": "u0100",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-11-11T00:38:10"
+    },
+    {
+      "session_id": "s00319",
+      "user_id": "u0151",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-12-26T07:09:49"
+    },
+    {
+      "session_id": "s00320",
+      "user_id": "u0107",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-11-30T02:34:25"
+    },
+    {
+      "session_id": "s00321",
+      "user_id": "u0105",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-10-22T10:16:30"
+    },
+    {
+      "session_id": "s00322",
+      "user_id": "u0114",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-10-10T23:30:46"
+    },
+    {
+      "session_id": "s00323",
+      "user_id": "u0176",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-10-07T05:05:30"
+    },
+    {
+      "session_id": "s00324",
+      "user_id": "u0102",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "organic",
+      "session_start": "2025-12-22T16:03:37"
+    },
+    {
+      "session_id": "s00325",
+      "user_id": "u0211",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-12-02T15:16:47"
+    },
+    {
+      "session_id": "s00326",
+      "user_id": "u0164",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-12-16T17:21:51"
+    },
+    {
+      "session_id": "s00327",
+      "user_id": "u0086",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-10-21T06:09:49"
+    },
+    {
+      "session_id": "s00328",
+      "user_id": "u0018",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-10-22T07:12:11"
+    },
+    {
+      "session_id": "s00329",
+      "user_id": "u0209",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-12-16T21:40:23"
+    },
+    {
+      "session_id": "s00330",
+      "user_id": "u0231",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-12-23T16:13:52"
+    },
+    {
+      "session_id": "s00331",
+      "user_id": "u0038",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-12-17T20:40:19"
+    },
+    {
+      "session_id": "s00332",
+      "user_id": "u0045",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-10-14T03:07:25"
+    },
+    {
+      "session_id": "s00333",
+      "user_id": "u0004",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-11-27T12:07:36"
+    },
+    {
+      "session_id": "s00334",
+      "user_id": "u0083",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-10-06T10:05:54"
+    },
+    {
+      "session_id": "s00335",
+      "user_id": "u0033",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-10-12T08:49:19"
+    },
+    {
+      "session_id": "s00336",
+      "user_id": "u0191",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-12-15T20:54:39"
+    },
+    {
+      "session_id": "s00337",
+      "user_id": "u0093",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-11-14T05:14:56"
+    },
+    {
+      "session_id": "s00338",
+      "user_id": "u0129",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-12-10T22:35:56"
+    },
+    {
+      "session_id": "s00339",
+      "user_id": "u0201",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-11-14T19:18:59"
+    },
+    {
+      "session_id": "s00340",
+      "user_id": "u0165",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-12-22T14:20:55"
+    },
+    {
+      "session_id": "s00341",
+      "user_id": "u0103",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-11-17T22:24:33"
+    },
+    {
+      "session_id": "s00342",
+      "user_id": "u0183",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-11-01T14:34:29"
+    },
+    {
+      "session_id": "s00343",
+      "user_id": "u0156",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-10-28T00:50:01"
+    },
+    {
+      "session_id": "s00344",
+      "user_id": "u0160",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-12-09T11:26:10"
+    },
+    {
+      "session_id": "s00345",
+      "user_id": "u0084",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-10-29T23:09:41"
+    },
+    {
+      "session_id": "s00346",
+      "user_id": "u0117",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-10-10T23:06:09"
+    },
+    {
+      "session_id": "s00347",
+      "user_id": "u0204",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-12-10T07:40:43"
+    },
+    {
+      "session_id": "s00348",
+      "user_id": "u0222",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-12-26T13:24:07"
+    },
+    {
+      "session_id": "s00349",
+      "user_id": "u0059",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-11-09T01:06:31"
+    },
+    {
+      "session_id": "s00350",
+      "user_id": "u0107",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-11-11T18:25:55"
+    },
+    {
+      "session_id": "s00351",
+      "user_id": "u0081",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-10-16T03:40:28"
+    },
+    {
+      "session_id": "s00352",
+      "user_id": "u0176",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-12-21T02:10:08"
+    },
+    {
+      "session_id": "s00353",
+      "user_id": "u0022",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-12-12T15:01:04"
+    },
+    {
+      "session_id": "s00354",
+      "user_id": "u0190",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-11-24T08:26:16"
+    },
+    {
+      "session_id": "s00355",
+      "user_id": "u0016",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-11-02T08:07:50"
+    },
+    {
+      "session_id": "s00356",
+      "user_id": "u0172",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-12-25T03:39:09"
+    },
+    {
+      "session_id": "s00357",
+      "user_id": "u0171",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-10-29T06:13:30"
+    },
+    {
+      "session_id": "s00358",
+      "user_id": "u0154",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-11-26T10:38:51"
+    },
+    {
+      "session_id": "s00359",
+      "user_id": "u0130",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-10-23T02:31:42"
+    },
+    {
+      "session_id": "s00360",
+      "user_id": "u0217",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-11-06T00:28:45"
+    },
+    {
+      "session_id": "s00361",
+      "user_id": "u0030",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-12-18T16:57:43"
+    },
+    {
+      "session_id": "s00362",
+      "user_id": "u0110",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-11-29T21:43:45"
+    },
+    {
+      "session_id": "s00363",
+      "user_id": "u0173",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-11-29T11:03:39"
+    },
+    {
+      "session_id": "s00364",
+      "user_id": "u0238",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-10-04T03:27:56"
+    },
+    {
+      "session_id": "s00365",
+      "user_id": "u0047",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-12-29T19:20:17"
+    },
+    {
+      "session_id": "s00366",
+      "user_id": "u0087",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-12-24T18:55:37"
+    },
+    {
+      "session_id": "s00367",
+      "user_id": "u0037",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-10-08T02:08:44"
+    },
+    {
+      "session_id": "s00368",
+      "user_id": "u0037",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-10-10T05:48:39"
+    },
+    {
+      "session_id": "s00369",
+      "user_id": "u0192",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-11-11T02:16:50"
+    },
+    {
+      "session_id": "s00370",
+      "user_id": "u0117",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-10-31T14:10:03"
+    },
+    {
+      "session_id": "s00371",
+      "user_id": "u0185",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-11-28T05:18:07"
+    },
+    {
+      "session_id": "s00372",
+      "user_id": "u0022",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-12-13T13:57:46"
+    },
+    {
+      "session_id": "s00373",
+      "user_id": "u0159",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-10-27T18:02:44"
+    },
+    {
+      "session_id": "s00374",
+      "user_id": "u0114",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-11-29T06:35:22"
+    },
+    {
+      "session_id": "s00375",
+      "user_id": "u0114",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-12-13T15:08:42"
+    },
+    {
+      "session_id": "s00376",
+      "user_id": "u0132",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-10-12T02:23:30"
+    },
+    {
+      "session_id": "s00377",
+      "user_id": "u0073",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-11-17T13:56:11"
+    },
+    {
+      "session_id": "s00378",
+      "user_id": "u0135",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-10-22T17:50:42"
+    },
+    {
+      "session_id": "s00379",
+      "user_id": "u0102",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-10-21T04:20:25"
+    },
+    {
+      "session_id": "s00380",
+      "user_id": "u0078",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-12-14T12:37:26"
+    },
+    {
+      "session_id": "s00381",
+      "user_id": "u0066",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-10-02T02:00:43"
+    },
+    {
+      "session_id": "s00382",
+      "user_id": "u0128",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-13T21:01:28"
+    },
+    {
+      "session_id": "s00383",
+      "user_id": "u0098",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-11-18T21:41:44"
+    },
+    {
+      "session_id": "s00384",
+      "user_id": "u0144",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-10-08T07:56:53"
+    },
+    {
+      "session_id": "s00385",
+      "user_id": "u0102",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-10-03T03:40:15"
+    },
+    {
+      "session_id": "s00386",
+      "user_id": "u0118",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-11-26T05:36:57"
+    },
+    {
+      "session_id": "s00387",
+      "user_id": "u0110",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-10-29T10:37:09"
+    },
+    {
+      "session_id": "s00388",
+      "user_id": "u0030",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-10-18T00:29:36"
+    },
+    {
+      "session_id": "s00389",
+      "user_id": "u0206",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-10-09T21:21:27"
+    },
+    {
+      "session_id": "s00390",
+      "user_id": "u0112",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-11-27T12:10:10"
+    },
+    {
+      "session_id": "s00391",
+      "user_id": "u0103",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-12-24T20:28:08"
+    },
+    {
+      "session_id": "s00392",
+      "user_id": "u0080",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-11-02T16:06:22"
+    },
+    {
+      "session_id": "s00393",
+      "user_id": "u0200",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-12-01T19:31:13"
+    },
+    {
+      "session_id": "s00394",
+      "user_id": "u0030",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-12-28T06:57:10"
+    },
+    {
+      "session_id": "s00395",
+      "user_id": "u0199",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-10-24T06:32:46"
+    },
+    {
+      "session_id": "s00396",
+      "user_id": "u0027",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-10-18T04:16:55"
+    },
+    {
+      "session_id": "s00397",
+      "user_id": "u0155",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-10-18T12:46:49"
+    },
+    {
+      "session_id": "s00398",
+      "user_id": "u0244",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-12-13T13:59:10"
+    },
+    {
+      "session_id": "s00399",
+      "user_id": "u0145",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-12-02T18:16:46"
+    },
+    {
+      "session_id": "s00400",
+      "user_id": "u0163",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-10-15T23:45:22"
+    },
+    {
+      "session_id": "s00401",
+      "user_id": "u0113",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-12-01T15:14:02"
+    },
+    {
+      "session_id": "s00402",
+      "user_id": "u0078",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-11-04T12:05:05"
+    },
+    {
+      "session_id": "s00403",
+      "user_id": "u0130",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-11-14T05:02:08"
+    },
+    {
+      "session_id": "s00404",
+      "user_id": "u0010",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-10-08T18:47:46"
+    },
+    {
+      "session_id": "s00405",
+      "user_id": "u0166",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-11-19T13:33:13"
+    },
+    {
+      "session_id": "s00406",
+      "user_id": "u0099",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-12-17T05:04:09"
+    },
+    {
+      "session_id": "s00407",
+      "user_id": "u0190",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-12-03T14:53:28"
+    },
+    {
+      "session_id": "s00408",
+      "user_id": "u0049",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-11-19T00:16:13"
+    },
+    {
+      "session_id": "s00409",
+      "user_id": "u0039",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-12-19T01:41:22"
+    },
+    {
+      "session_id": "s00410",
+      "user_id": "u0231",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-11-19T07:41:03"
+    },
+    {
+      "session_id": "s00411",
+      "user_id": "u0166",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-12-09T00:52:41"
+    },
+    {
+      "session_id": "s00412",
+      "user_id": "u0113",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-11-29T12:56:58"
+    },
+    {
+      "session_id": "s00413",
+      "user_id": "u0041",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-11-07T22:44:45"
+    },
+    {
+      "session_id": "s00414",
+      "user_id": "u0105",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-10-06T10:01:13"
+    },
+    {
+      "session_id": "s00415",
+      "user_id": "u0203",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-10-07T17:35:08"
+    },
+    {
+      "session_id": "s00416",
+      "user_id": "u0085",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-10-28T22:06:37"
+    },
+    {
+      "session_id": "s00417",
+      "user_id": "u0065",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-12-25T02:53:20"
+    },
+    {
+      "session_id": "s00418",
+      "user_id": "u0039",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-12-04T18:19:41"
+    },
+    {
+      "session_id": "s00419",
+      "user_id": "u0037",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-10-13T20:28:44"
+    },
+    {
+      "session_id": "s00420",
+      "user_id": "u0153",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-11-24T14:22:58"
+    },
+    {
+      "session_id": "s00421",
+      "user_id": "u0097",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-12-19T06:51:28"
+    },
+    {
+      "session_id": "s00422",
+      "user_id": "u0033",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-10-10T09:45:40"
+    },
+    {
+      "session_id": "s00423",
+      "user_id": "u0166",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-11-05T11:07:14"
+    },
+    {
+      "session_id": "s00424",
+      "user_id": "u0005",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-10-22T03:06:18"
+    },
+    {
+      "session_id": "s00425",
+      "user_id": "u0088",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-14T16:33:01"
+    },
+    {
+      "session_id": "s00426",
+      "user_id": "u0040",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-11-19T15:00:09"
+    },
+    {
+      "session_id": "s00427",
+      "user_id": "u0198",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-10-04T23:57:28"
+    },
+    {
+      "session_id": "s00428",
+      "user_id": "u0170",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-10-14T01:21:59"
+    },
+    {
+      "session_id": "s00429",
+      "user_id": "u0153",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-18T21:24:05"
+    },
+    {
+      "session_id": "s00430",
+      "user_id": "u0213",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-12-18T21:12:30"
+    },
+    {
+      "session_id": "s00431",
+      "user_id": "u0232",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-10-05T13:48:38"
+    },
+    {
+      "session_id": "s00432",
+      "user_id": "u0106",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-11-13T11:03:28"
+    },
+    {
+      "session_id": "s00433",
+      "user_id": "u0157",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-10-24T01:15:58"
+    },
+    {
+      "session_id": "s00434",
+      "user_id": "u0137",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-12-28T02:24:46"
+    },
+    {
+      "session_id": "s00435",
+      "user_id": "u0214",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-11-13T02:39:58"
+    },
+    {
+      "session_id": "s00436",
+      "user_id": "u0119",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-11-19T03:51:27"
+    },
+    {
+      "session_id": "s00437",
+      "user_id": "u0136",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-12-18T03:04:09"
+    },
+    {
+      "session_id": "s00438",
+      "user_id": "u0155",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-10-06T09:35:15"
+    },
+    {
+      "session_id": "s00439",
+      "user_id": "u0165",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-11-24T04:10:24"
+    },
+    {
+      "session_id": "s00440",
+      "user_id": "u0240",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-12-22T23:21:38"
+    },
+    {
+      "session_id": "s00441",
+      "user_id": "u0032",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-10-27T19:38:59"
+    },
+    {
+      "session_id": "s00442",
+      "user_id": "u0116",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-10-10T05:42:29"
+    },
+    {
+      "session_id": "s00443",
+      "user_id": "u0243",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-12-26T05:20:12"
+    },
+    {
+      "session_id": "s00444",
+      "user_id": "u0090",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-11-08T19:48:16"
+    },
+    {
+      "session_id": "s00445",
+      "user_id": "u0129",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-10-09T06:09:16"
+    },
+    {
+      "session_id": "s00446",
+      "user_id": "u0096",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-12-30T16:58:53"
+    },
+    {
+      "session_id": "s00447",
+      "user_id": "u0026",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-12-17T04:03:01"
+    },
+    {
+      "session_id": "s00448",
+      "user_id": "u0038",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-12-29T09:41:16"
+    },
+    {
+      "session_id": "s00449",
+      "user_id": "u0213",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-12-14T00:13:40"
+    },
+    {
+      "session_id": "s00450",
+      "user_id": "u0181",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-10-01T20:14:10"
+    },
+    {
+      "session_id": "s00451",
+      "user_id": "u0232",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-10-22T06:30:43"
+    },
+    {
+      "session_id": "s00452",
+      "user_id": "u0214",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-11-21T13:47:48"
+    },
+    {
+      "session_id": "s00453",
+      "user_id": "u0109",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-10-24T09:44:30"
+    },
+    {
+      "session_id": "s00454",
+      "user_id": "u0078",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-11-11T02:15:51"
+    },
+    {
+      "session_id": "s00455",
+      "user_id": "u0164",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-10-12T02:19:03"
+    },
+    {
+      "session_id": "s00456",
+      "user_id": "u0215",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-10-02T22:17:49"
+    },
+    {
+      "session_id": "s00457",
+      "user_id": "u0162",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-12-10T02:19:46"
+    },
+    {
+      "session_id": "s00458",
+      "user_id": "u0037",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-11-30T00:36:36"
+    },
+    {
+      "session_id": "s00459",
+      "user_id": "u0091",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-10-19T12:28:22"
+    },
+    {
+      "session_id": "s00460",
+      "user_id": "u0171",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-11-05T08:16:03"
+    },
+    {
+      "session_id": "s00461",
+      "user_id": "u0018",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-12-16T16:28:24"
+    },
+    {
+      "session_id": "s00462",
+      "user_id": "u0130",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-12-25T03:00:35"
+    },
+    {
+      "session_id": "s00463",
+      "user_id": "u0121",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-11-06T13:51:27"
+    },
+    {
+      "session_id": "s00464",
+      "user_id": "u0065",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-12-16T21:23:05"
+    },
+    {
+      "session_id": "s00465",
+      "user_id": "u0018",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "organic",
+      "session_start": "2025-12-15T05:43:42"
+    },
+    {
+      "session_id": "s00466",
+      "user_id": "u0149",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-10-14T06:52:00"
+    },
+    {
+      "session_id": "s00467",
+      "user_id": "u0012",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-12-19T07:36:46"
+    },
+    {
+      "session_id": "s00468",
+      "user_id": "u0165",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-12-07T20:22:27"
+    },
+    {
+      "session_id": "s00469",
+      "user_id": "u0123",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-07T11:02:05"
+    },
+    {
+      "session_id": "s00470",
+      "user_id": "u0184",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-10-20T21:44:27"
+    },
+    {
+      "session_id": "s00471",
+      "user_id": "u0012",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-12-30T22:54:43"
+    },
+    {
+      "session_id": "s00472",
+      "user_id": "u0080",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-11-16T07:06:05"
+    },
+    {
+      "session_id": "s00473",
+      "user_id": "u0065",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-10-29T02:41:12"
+    },
+    {
+      "session_id": "s00474",
+      "user_id": "u0092",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-10-27T20:38:27"
+    },
+    {
+      "session_id": "s00475",
+      "user_id": "u0032",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-12-12T12:01:56"
+    },
+    {
+      "session_id": "s00476",
+      "user_id": "u0113",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-11-18T12:14:14"
+    },
+    {
+      "session_id": "s00477",
+      "user_id": "u0178",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-10-27T05:30:15"
+    },
+    {
+      "session_id": "s00478",
+      "user_id": "u0206",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-10-08T23:54:47"
+    },
+    {
+      "session_id": "s00479",
+      "user_id": "u0111",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-11-23T07:02:50"
+    },
+    {
+      "session_id": "s00480",
+      "user_id": "u0076",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-11-02T04:06:31"
+    },
+    {
+      "session_id": "s00481",
+      "user_id": "u0170",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-11-28T20:12:36"
+    },
+    {
+      "session_id": "s00482",
+      "user_id": "u0184",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-11-04T11:09:49"
+    },
+    {
+      "session_id": "s00483",
+      "user_id": "u0115",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-11-30T00:42:28"
+    },
+    {
+      "session_id": "s00484",
+      "user_id": "u0112",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-10-08T14:51:30"
+    },
+    {
+      "session_id": "s00485",
+      "user_id": "u0172",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-11-20T03:34:37"
+    },
+    {
+      "session_id": "s00486",
+      "user_id": "u0206",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-10-04T08:33:46"
+    },
+    {
+      "session_id": "s00487",
+      "user_id": "u0037",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-10-04T17:05:14"
+    },
+    {
+      "session_id": "s00488",
+      "user_id": "u0033",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-11-05T11:52:19"
+    },
+    {
+      "session_id": "s00489",
+      "user_id": "u0099",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-10-16T05:32:12"
+    },
+    {
+      "session_id": "s00490",
+      "user_id": "u0174",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-11-13T10:27:12"
+    },
+    {
+      "session_id": "s00491",
+      "user_id": "u0196",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-11-21T17:43:51"
+    },
+    {
+      "session_id": "s00492",
+      "user_id": "u0094",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-10-25T13:38:14"
+    },
+    {
+      "session_id": "s00493",
+      "user_id": "u0246",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-11-18T18:51:24"
+    },
+    {
+      "session_id": "s00494",
+      "user_id": "u0133",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-10-26T17:59:01"
+    },
+    {
+      "session_id": "s00495",
+      "user_id": "u0199",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-10-22T03:59:07"
+    },
+    {
+      "session_id": "s00496",
+      "user_id": "u0157",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-10-20T18:26:57"
+    },
+    {
+      "session_id": "s00497",
+      "user_id": "u0032",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-11-14T05:20:08"
+    },
+    {
+      "session_id": "s00498",
+      "user_id": "u0045",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-12-19T00:37:57"
+    },
+    {
+      "session_id": "s00499",
+      "user_id": "u0175",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-12-09T05:20:57"
+    },
+    {
+      "session_id": "s00500",
+      "user_id": "u0017",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-12-26T20:57:12"
+    },
+    {
+      "session_id": "s00501",
+      "user_id": "u0077",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-12-17T09:26:47"
+    },
+    {
+      "session_id": "s00502",
+      "user_id": "u0093",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "organic",
+      "session_start": "2025-10-20T20:19:05"
+    },
+    {
+      "session_id": "s00503",
+      "user_id": "u0203",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-10-03T21:14:46"
+    },
+    {
+      "session_id": "s00504",
+      "user_id": "u0093",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-11-15T17:08:04"
+    },
+    {
+      "session_id": "s00505",
+      "user_id": "u0206",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-12-26T04:26:36"
+    },
+    {
+      "session_id": "s00506",
+      "user_id": "u0023",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-12-09T22:34:34"
+    },
+    {
+      "session_id": "s00507",
+      "user_id": "u0185",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-12-15T00:16:59"
+    },
+    {
+      "session_id": "s00508",
+      "user_id": "u0105",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-11-01T02:43:40"
+    },
+    {
+      "session_id": "s00509",
+      "user_id": "u0165",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-12-06T08:46:07"
+    },
+    {
+      "session_id": "s00510",
+      "user_id": "u0133",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-12-02T10:49:40"
+    },
+    {
+      "session_id": "s00511",
+      "user_id": "u0151",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-11-12T08:04:25"
+    },
+    {
+      "session_id": "s00512",
+      "user_id": "u0129",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-11-20T15:15:55"
+    },
+    {
+      "session_id": "s00513",
+      "user_id": "u0040",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-11-01T15:51:14"
+    },
+    {
+      "session_id": "s00514",
+      "user_id": "u0240",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-12-31T16:27:55"
+    },
+    {
+      "session_id": "s00515",
+      "user_id": "u0133",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-10-25T15:57:09"
+    },
+    {
+      "session_id": "s00516",
+      "user_id": "u0051",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-10-13T11:40:04"
+    },
+    {
+      "session_id": "s00517",
+      "user_id": "u0161",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-10-10T09:42:14"
+    },
+    {
+      "session_id": "s00518",
+      "user_id": "u0129",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-12-31T18:06:11"
+    },
+    {
+      "session_id": "s00519",
+      "user_id": "u0149",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-12-10T07:11:45"
+    },
+    {
+      "session_id": "s00520",
+      "user_id": "u0231",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-10-05T07:59:22"
+    },
+    {
+      "session_id": "s00521",
+      "user_id": "u0212",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-12-02T14:41:43"
+    },
+    {
+      "session_id": "s00522",
+      "user_id": "u0198",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-12-14T19:08:38"
+    },
+    {
+      "session_id": "s00523",
+      "user_id": "u0147",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-11-18T16:30:46"
+    },
+    {
+      "session_id": "s00524",
+      "user_id": "u0228",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-12-02T15:45:08"
+    },
+    {
+      "session_id": "s00525",
+      "user_id": "u0245",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "referral",
+      "session_start": "2025-12-18T11:03:33"
+    },
+    {
+      "session_id": "s00526",
+      "user_id": "u0207",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-11-14T08:50:03"
+    },
+    {
+      "session_id": "s00527",
+      "user_id": "u0019",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-11-13T00:21:18"
+    },
+    {
+      "session_id": "s00528",
+      "user_id": "u0107",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "referral",
+      "session_start": "2025-11-03T08:42:22"
+    },
+    {
+      "session_id": "s00529",
+      "user_id": "u0156",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-12-11T14:48:33"
+    },
+    {
+      "session_id": "s00530",
+      "user_id": "u0221",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "referral",
+      "session_start": "2025-12-14T04:28:40"
+    },
+    {
+      "session_id": "s00531",
+      "user_id": "u0095",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-11-01T07:35:38"
+    },
+    {
+      "session_id": "s00532",
+      "user_id": "u0062",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-11-13T23:38:04"
+    },
+    {
+      "session_id": "s00533",
+      "user_id": "u0064",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-10-29T12:14:34"
+    },
+    {
+      "session_id": "s00534",
+      "user_id": "u0243",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-11-10T22:19:28"
+    },
+    {
+      "session_id": "s00535",
+      "user_id": "u0064",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-12-30T23:47:55"
+    },
+    {
+      "session_id": "s00536",
+      "user_id": "u0148",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-12-14T10:12:06"
+    },
+    {
+      "session_id": "s00537",
+      "user_id": "u0041",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-11-18T18:11:39"
+    },
+    {
+      "session_id": "s00538",
+      "user_id": "u0226",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-10-10T01:49:46"
+    },
+    {
+      "session_id": "s00539",
+      "user_id": "u0242",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-10-24T16:56:18"
+    },
+    {
+      "session_id": "s00540",
+      "user_id": "u0056",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-10-06T05:46:03"
+    },
+    {
+      "session_id": "s00541",
+      "user_id": "u0073",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-10-29T01:50:31"
+    },
+    {
+      "session_id": "s00542",
+      "user_id": "u0138",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-11-12T04:08:04"
+    },
+    {
+      "session_id": "s00543",
+      "user_id": "u0035",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-12-14T11:54:54"
+    },
+    {
+      "session_id": "s00544",
+      "user_id": "u0104",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-10-06T07:12:21"
+    },
+    {
+      "session_id": "s00545",
+      "user_id": "u0146",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-11-24T01:06:10"
+    },
+    {
+      "session_id": "s00546",
+      "user_id": "u0074",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-11-14T01:24:06"
+    },
+    {
+      "session_id": "s00547",
+      "user_id": "u0196",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-12-06T09:26:37"
+    },
+    {
+      "session_id": "s00548",
+      "user_id": "u0157",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "organic",
+      "session_start": "2025-11-08T13:51:43"
+    },
+    {
+      "session_id": "s00549",
+      "user_id": "u0096",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-12-13T15:11:46"
+    },
+    {
+      "session_id": "s00550",
+      "user_id": "u0037",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-11-09T07:17:58"
+    },
+    {
+      "session_id": "s00551",
+      "user_id": "u0129",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-10-14T15:19:04"
+    },
+    {
+      "session_id": "s00552",
+      "user_id": "u0183",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-11-20T18:07:58"
+    },
+    {
+      "session_id": "s00553",
+      "user_id": "u0117",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-10-14T21:42:47"
+    },
+    {
+      "session_id": "s00554",
+      "user_id": "u0084",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-11-08T11:39:01"
+    },
+    {
+      "session_id": "s00555",
+      "user_id": "u0158",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-11-27T23:28:43"
+    },
+    {
+      "session_id": "s00556",
+      "user_id": "u0087",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-11-22T00:26:30"
+    },
+    {
+      "session_id": "s00557",
+      "user_id": "u0126",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-11-16T10:34:47"
+    },
+    {
+      "session_id": "s00558",
+      "user_id": "u0209",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-12-05T18:04:57"
+    },
+    {
+      "session_id": "s00559",
+      "user_id": "u0029",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-12-17T16:34:23"
+    },
+    {
+      "session_id": "s00560",
+      "user_id": "u0231",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-11-28T06:54:00"
+    },
+    {
+      "session_id": "s00561",
+      "user_id": "u0122",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-11-26T09:59:08"
+    },
+    {
+      "session_id": "s00562",
+      "user_id": "u0059",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-11-16T23:31:36"
+    },
+    {
+      "session_id": "s00563",
+      "user_id": "u0044",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-12-15T12:57:47"
+    },
+    {
+      "session_id": "s00564",
+      "user_id": "u0216",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-04T09:33:52"
+    },
+    {
+      "session_id": "s00565",
+      "user_id": "u0147",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-10-03T04:07:38"
+    },
+    {
+      "session_id": "s00566",
+      "user_id": "u0113",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "referral",
+      "session_start": "2025-11-10T10:16:00"
+    },
+    {
+      "session_id": "s00567",
+      "user_id": "u0177",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-12-15T13:48:58"
+    },
+    {
+      "session_id": "s00568",
+      "user_id": "u0157",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-12-08T20:34:31"
+    },
+    {
+      "session_id": "s00569",
+      "user_id": "u0036",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-11-01T21:25:13"
+    },
+    {
+      "session_id": "s00570",
+      "user_id": "u0170",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-10-31T19:05:47"
+    },
+    {
+      "session_id": "s00571",
+      "user_id": "u0245",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-11-03T13:40:47"
+    },
+    {
+      "session_id": "s00572",
+      "user_id": "u0140",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-11-29T13:34:53"
+    },
+    {
+      "session_id": "s00573",
+      "user_id": "u0124",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-11-24T12:26:10"
+    },
+    {
+      "session_id": "s00574",
+      "user_id": "u0077",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-12-08T18:32:17"
+    },
+    {
+      "session_id": "s00575",
+      "user_id": "u0054",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-11-01T02:45:30"
+    },
+    {
+      "session_id": "s00576",
+      "user_id": "u0123",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-10-29T06:35:52"
+    },
+    {
+      "session_id": "s00577",
+      "user_id": "u0032",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-11-07T04:45:05"
+    },
+    {
+      "session_id": "s00578",
+      "user_id": "u0230",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-12-15T09:22:13"
+    },
+    {
+      "session_id": "s00579",
+      "user_id": "u0206",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-10-29T06:13:38"
+    },
+    {
+      "session_id": "s00580",
+      "user_id": "u0245",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-12-30T01:05:54"
+    },
+    {
+      "session_id": "s00581",
+      "user_id": "u0114",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-10-22T02:37:31"
+    },
+    {
+      "session_id": "s00582",
+      "user_id": "u0052",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-12-07T22:11:48"
+    },
+    {
+      "session_id": "s00583",
+      "user_id": "u0070",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-12-12T06:24:03"
+    },
+    {
+      "session_id": "s00584",
+      "user_id": "u0151",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "organic",
+      "session_start": "2025-12-05T08:49:34"
+    },
+    {
+      "session_id": "s00585",
+      "user_id": "u0232",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-06T10:18:47"
+    },
+    {
+      "session_id": "s00586",
+      "user_id": "u0026",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-10-11T02:17:11"
+    },
+    {
+      "session_id": "s00587",
+      "user_id": "u0175",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-12-30T12:57:33"
+    },
+    {
+      "session_id": "s00588",
+      "user_id": "u0041",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-11-16T16:32:08"
+    },
+    {
+      "session_id": "s00589",
+      "user_id": "u0167",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-11-01T12:22:29"
+    },
+    {
+      "session_id": "s00590",
+      "user_id": "u0074",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-12-03T15:57:58"
+    },
+    {
+      "session_id": "s00591",
+      "user_id": "u0147",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-12-28T23:58:46"
+    },
+    {
+      "session_id": "s00592",
+      "user_id": "u0236",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "referral",
+      "session_start": "2025-12-31T00:11:50"
+    },
+    {
+      "session_id": "s00593",
+      "user_id": "u0236",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-12-16T20:04:52"
+    },
+    {
+      "session_id": "s00594",
+      "user_id": "u0127",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-12-25T10:57:34"
+    },
+    {
+      "session_id": "s00595",
+      "user_id": "u0010",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-11-28T20:35:10"
+    },
+    {
+      "session_id": "s00596",
+      "user_id": "u0028",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-12-02T14:21:58"
+    },
+    {
+      "session_id": "s00597",
+      "user_id": "u0140",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "referral",
+      "session_start": "2025-12-22T23:06:46"
+    },
+    {
+      "session_id": "s00598",
+      "user_id": "u0130",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-12-18T20:40:22"
+    },
+    {
+      "session_id": "s00599",
+      "user_id": "u0029",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-12-03T06:36:51"
+    },
+    {
+      "session_id": "s00600",
+      "user_id": "u0066",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "organic",
+      "session_start": "2025-12-11T20:26:38"
+    },
+    {
+      "session_id": "s00601",
+      "user_id": "u0087",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-10-18T08:55:58"
+    },
+    {
+      "session_id": "s00602",
+      "user_id": "u0157",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-11-20T08:41:27"
+    },
+    {
+      "session_id": "s00603",
+      "user_id": "u0084",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-10-19T06:34:17"
+    },
+    {
+      "session_id": "s00604",
+      "user_id": "u0036",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-10-01T23:54:55"
+    },
+    {
+      "session_id": "s00605",
+      "user_id": "u0067",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-12-13T12:22:49"
+    },
+    {
+      "session_id": "s00606",
+      "user_id": "u0069",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-12-10T12:26:18"
+    },
+    {
+      "session_id": "s00607",
+      "user_id": "u0147",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-12-07T14:16:04"
+    },
+    {
+      "session_id": "s00608",
+      "user_id": "u0061",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-11-15T12:26:56"
+    },
+    {
+      "session_id": "s00609",
+      "user_id": "u0079",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-12-29T22:59:34"
+    },
+    {
+      "session_id": "s00610",
+      "user_id": "u0230",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-12-07T08:29:35"
+    },
+    {
+      "session_id": "s00611",
+      "user_id": "u0031",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-11-30T00:10:51"
+    },
+    {
+      "session_id": "s00612",
+      "user_id": "u0057",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-10-16T04:56:53"
+    },
+    {
+      "session_id": "s00613",
+      "user_id": "u0117",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-11-10T16:59:25"
+    },
+    {
+      "session_id": "s00614",
+      "user_id": "u0180",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-12-18T04:47:01"
+    },
+    {
+      "session_id": "s00615",
+      "user_id": "u0171",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-12-06T09:18:41"
+    },
+    {
+      "session_id": "s00616",
+      "user_id": "u0194",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-11-21T08:31:09"
+    },
+    {
+      "session_id": "s00617",
+      "user_id": "u0115",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-10-08T21:59:33"
+    },
+    {
+      "session_id": "s00618",
+      "user_id": "u0235",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-12-20T19:11:00"
+    },
+    {
+      "session_id": "s00619",
+      "user_id": "u0141",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-11-22T10:30:31"
+    },
+    {
+      "session_id": "s00620",
+      "user_id": "u0039",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-11-13T05:33:47"
+    },
+    {
+      "session_id": "s00621",
+      "user_id": "u0030",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-11-17T19:03:06"
+    },
+    {
+      "session_id": "s00622",
+      "user_id": "u0024",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-11-14T08:34:25"
+    },
+    {
+      "session_id": "s00623",
+      "user_id": "u0034",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-11-25T02:00:29"
+    },
+    {
+      "session_id": "s00624",
+      "user_id": "u0015",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-12-10T13:21:53"
+    },
+    {
+      "session_id": "s00625",
+      "user_id": "u0006",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-12-12T17:51:01"
+    },
+    {
+      "session_id": "s00626",
+      "user_id": "u0056",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-11-11T11:17:11"
+    },
+    {
+      "session_id": "s00627",
+      "user_id": "u0089",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-10-07T04:24:20"
+    },
+    {
+      "session_id": "s00628",
+      "user_id": "u0240",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-10-29T04:58:11"
+    },
+    {
+      "session_id": "s00629",
+      "user_id": "u0105",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-12-14T16:30:28"
+    },
+    {
+      "session_id": "s00630",
+      "user_id": "u0165",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-11-06T16:33:25"
+    },
+    {
+      "session_id": "s00631",
+      "user_id": "u0229",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-11-06T19:19:03"
+    },
+    {
+      "session_id": "s00632",
+      "user_id": "u0021",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-10-14T05:53:19"
+    },
+    {
+      "session_id": "s00633",
+      "user_id": "u0168",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-11-22T11:54:10"
+    },
+    {
+      "session_id": "s00634",
+      "user_id": "u0101",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-12-21T09:16:31"
+    },
+    {
+      "session_id": "s00635",
+      "user_id": "u0001",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-12-05T17:22:06"
+    },
+    {
+      "session_id": "s00636",
+      "user_id": "u0185",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-11-07T03:46:41"
+    },
+    {
+      "session_id": "s00637",
+      "user_id": "u0211",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-11-03T22:36:38"
+    },
+    {
+      "session_id": "s00638",
+      "user_id": "u0040",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "organic",
+      "session_start": "2025-10-04T11:04:18"
+    },
+    {
+      "session_id": "s00639",
+      "user_id": "u0208",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-12-14T17:02:02"
+    },
+    {
+      "session_id": "s00640",
+      "user_id": "u0240",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-07T20:47:57"
+    },
+    {
+      "session_id": "s00641",
+      "user_id": "u0026",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-11-28T08:56:23"
+    },
+    {
+      "session_id": "s00642",
+      "user_id": "u0173",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-10-25T02:16:18"
+    },
+    {
+      "session_id": "s00643",
+      "user_id": "u0190",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-10-24T02:03:00"
+    },
+    {
+      "session_id": "s00644",
+      "user_id": "u0139",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-10-14T22:32:22"
+    },
+    {
+      "session_id": "s00645",
+      "user_id": "u0129",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-11-01T07:05:58"
+    },
+    {
+      "session_id": "s00646",
+      "user_id": "u0148",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-10-24T08:01:35"
+    },
+    {
+      "session_id": "s00647",
+      "user_id": "u0078",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-10-22T19:04:00"
+    },
+    {
+      "session_id": "s00648",
+      "user_id": "u0106",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-11-24T09:14:50"
+    },
+    {
+      "session_id": "s00649",
+      "user_id": "u0243",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-12-01T02:40:11"
+    },
+    {
+      "session_id": "s00650",
+      "user_id": "u0174",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-10-05T21:14:52"
+    },
+    {
+      "session_id": "s00651",
+      "user_id": "u0249",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-12-16T15:03:26"
+    },
+    {
+      "session_id": "s00652",
+      "user_id": "u0135",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-11-09T23:18:46"
+    },
+    {
+      "session_id": "s00653",
+      "user_id": "u0039",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "referral",
+      "session_start": "2025-12-13T13:55:00"
+    },
+    {
+      "session_id": "s00654",
+      "user_id": "u0138",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-30T12:45:59"
+    },
+    {
+      "session_id": "s00655",
+      "user_id": "u0220",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-12-29T03:30:05"
+    },
+    {
+      "session_id": "s00656",
+      "user_id": "u0015",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-11-24T10:34:20"
+    },
+    {
+      "session_id": "s00657",
+      "user_id": "u0136",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-26T02:10:58"
+    },
+    {
+      "session_id": "s00658",
+      "user_id": "u0053",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-12-29T20:56:33"
+    },
+    {
+      "session_id": "s00659",
+      "user_id": "u0116",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-12-10T16:24:17"
+    },
+    {
+      "session_id": "s00660",
+      "user_id": "u0213",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-11-06T22:51:54"
+    },
+    {
+      "session_id": "s00661",
+      "user_id": "u0173",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-12-25T03:40:59"
+    },
+    {
+      "session_id": "s00662",
+      "user_id": "u0019",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "social",
+      "session_start": "2025-12-10T15:45:12"
+    },
+    {
+      "session_id": "s00663",
+      "user_id": "u0172",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-10-21T14:44:48"
+    },
+    {
+      "session_id": "s00664",
+      "user_id": "u0223",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-10-21T21:32:52"
+    },
+    {
+      "session_id": "s00665",
+      "user_id": "u0240",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-12-12T20:21:17"
+    },
+    {
+      "session_id": "s00666",
+      "user_id": "u0194",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-12-08T15:53:58"
+    },
+    {
+      "session_id": "s00667",
+      "user_id": "u0053",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-11-01T13:25:02"
+    },
+    {
+      "session_id": "s00668",
+      "user_id": "u0199",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-11-22T03:29:41"
+    },
+    {
+      "session_id": "s00669",
+      "user_id": "u0167",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-11-05T06:01:57"
+    },
+    {
+      "session_id": "s00670",
+      "user_id": "u0132",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-12-18T06:41:53"
+    },
+    {
+      "session_id": "s00671",
+      "user_id": "u0185",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-12-29T02:32:40"
+    },
+    {
+      "session_id": "s00672",
+      "user_id": "u0053",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-10-05T18:31:28"
+    },
+    {
+      "session_id": "s00673",
+      "user_id": "u0145",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-10-02T21:47:42"
+    },
+    {
+      "session_id": "s00674",
+      "user_id": "u0067",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-12-10T05:44:57"
+    },
+    {
+      "session_id": "s00675",
+      "user_id": "u0107",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-11-02T08:38:30"
+    },
+    {
+      "session_id": "s00676",
+      "user_id": "u0059",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-11-18T19:27:24"
+    },
+    {
+      "session_id": "s00677",
+      "user_id": "u0141",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-10-26T07:36:53"
+    },
+    {
+      "session_id": "s00678",
+      "user_id": "u0196",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-11-15T01:48:33"
+    },
+    {
+      "session_id": "s00679",
+      "user_id": "u0044",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-10-17T18:25:03"
+    },
+    {
+      "session_id": "s00680",
+      "user_id": "u0036",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-10-19T04:51:44"
+    },
+    {
+      "session_id": "s00681",
+      "user_id": "u0235",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-11-21T04:52:44"
+    },
+    {
+      "session_id": "s00682",
+      "user_id": "u0009",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-12-14T13:02:18"
+    },
+    {
+      "session_id": "s00683",
+      "user_id": "u0002",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-07T22:22:36"
+    },
+    {
+      "session_id": "s00684",
+      "user_id": "u0182",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-11-19T10:26:35"
+    },
+    {
+      "session_id": "s00685",
+      "user_id": "u0117",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "social",
+      "session_start": "2025-12-02T06:00:55"
+    },
+    {
+      "session_id": "s00686",
+      "user_id": "u0171",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "email",
+      "session_start": "2025-10-02T20:39:27"
+    },
+    {
+      "session_id": "s00687",
+      "user_id": "u0002",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-10-02T11:36:53"
+    },
+    {
+      "session_id": "s00688",
+      "user_id": "u0005",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-11-22T08:21:36"
+    },
+    {
+      "session_id": "s00689",
+      "user_id": "u0074",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-12-18T14:30:24"
+    },
+    {
+      "session_id": "s00690",
+      "user_id": "u0241",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-11-21T05:54:23"
+    },
+    {
+      "session_id": "s00691",
+      "user_id": "u0039",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-11-21T10:43:52"
+    },
+    {
+      "session_id": "s00692",
+      "user_id": "u0065",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-10-09T00:07:41"
+    },
+    {
+      "session_id": "s00693",
+      "user_id": "u0096",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-10-24T22:42:55"
+    },
+    {
+      "session_id": "s00694",
+      "user_id": "u0179",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-12-03T19:18:52"
+    },
+    {
+      "session_id": "s00695",
+      "user_id": "u0220",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-10-10T09:52:19"
+    },
+    {
+      "session_id": "s00696",
+      "user_id": "u0104",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-11-16T13:10:20"
+    },
+    {
+      "session_id": "s00697",
+      "user_id": "u0015",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-10-09T08:40:21"
+    },
+    {
+      "session_id": "s00698",
+      "user_id": "u0128",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-11-25T06:32:29"
+    },
+    {
+      "session_id": "s00699",
+      "user_id": "u0220",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-10-23T15:23:41"
+    },
+    {
+      "session_id": "s00700",
+      "user_id": "u0055",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-10-27T15:41:50"
+    },
+    {
+      "session_id": "s00701",
+      "user_id": "u0012",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-12-27T15:32:52"
+    },
+    {
+      "session_id": "s00702",
+      "user_id": "u0140",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-10-18T17:55:34"
+    },
+    {
+      "session_id": "s00703",
+      "user_id": "u0238",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-11-27T07:53:35"
+    },
+    {
+      "session_id": "s00704",
+      "user_id": "u0037",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-12-30T12:26:07"
+    },
+    {
+      "session_id": "s00705",
+      "user_id": "u0020",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-10-24T16:20:26"
+    },
+    {
+      "session_id": "s00706",
+      "user_id": "u0146",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-11-02T12:59:11"
+    },
+    {
+      "session_id": "s00707",
+      "user_id": "u0099",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "organic",
+      "session_start": "2025-11-18T22:55:54"
+    },
+    {
+      "session_id": "s00708",
+      "user_id": "u0191",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-11-12T18:29:22"
+    },
+    {
+      "session_id": "s00709",
+      "user_id": "u0060",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-12-14T23:54:46"
+    },
+    {
+      "session_id": "s00710",
+      "user_id": "u0158",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-10-04T05:01:58"
+    },
+    {
+      "session_id": "s00711",
+      "user_id": "u0163",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-11-17T23:11:20"
+    },
+    {
+      "session_id": "s00712",
+      "user_id": "u0059",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-11-12T06:16:43"
+    },
+    {
+      "session_id": "s00713",
+      "user_id": "u0048",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-10-09T15:40:54"
+    },
+    {
+      "session_id": "s00714",
+      "user_id": "u0198",
+      "device": "web",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-12-09T13:39:47"
+    },
+    {
+      "session_id": "s00715",
+      "user_id": "u0019",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "referral",
+      "session_start": "2025-11-07T05:27:50"
+    },
+    {
+      "session_id": "s00716",
+      "user_id": "u0183",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-11-01T01:54:49"
+    },
+    {
+      "session_id": "s00717",
+      "user_id": "u0093",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-12-31T21:15:23"
+    },
+    {
+      "session_id": "s00718",
+      "user_id": "u0079",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-10-11T06:12:59"
+    },
+    {
+      "session_id": "s00719",
+      "user_id": "u0034",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-11-13T21:52:53"
+    },
+    {
+      "session_id": "s00720",
+      "user_id": "u0143",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-10-11T08:41:23"
+    },
+    {
+      "session_id": "s00721",
+      "user_id": "u0007",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-10-10T08:51:19"
+    },
+    {
+      "session_id": "s00722",
+      "user_id": "u0153",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-12-24T04:36:33"
+    },
+    {
+      "session_id": "s00723",
+      "user_id": "u0099",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-11-07T23:38:18"
+    },
+    {
+      "session_id": "s00724",
+      "user_id": "u0200",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-12-28T05:17:11"
+    },
+    {
+      "session_id": "s00725",
+      "user_id": "u0063",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-12-06T20:54:07"
+    },
+    {
+      "session_id": "s00726",
+      "user_id": "u0098",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-10-30T13:41:12"
+    },
+    {
+      "session_id": "s00727",
+      "user_id": "u0069",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "organic",
+      "session_start": "2025-10-17T13:37:17"
+    },
+    {
+      "session_id": "s00728",
+      "user_id": "u0112",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-11-17T08:20:26"
+    },
+    {
+      "session_id": "s00729",
+      "user_id": "u0201",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "ads",
+      "session_start": "2025-10-25T06:35:47"
+    },
+    {
+      "session_id": "s00730",
+      "user_id": "u0185",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-11-30T04:56:32"
+    },
+    {
+      "session_id": "s00731",
+      "user_id": "u0051",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-10-30T21:54:16"
+    },
+    {
+      "session_id": "s00732",
+      "user_id": "u0002",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "social",
+      "session_start": "2025-11-07T05:12:27"
+    },
+    {
+      "session_id": "s00733",
+      "user_id": "u0206",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-11-12T03:24:30"
+    },
+    {
+      "session_id": "s00734",
+      "user_id": "u0209",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-10-30T12:03:53"
+    },
+    {
+      "session_id": "s00735",
+      "user_id": "u0083",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-11-16T20:10:24"
+    },
+    {
+      "session_id": "s00736",
+      "user_id": "u0081",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-10-29T15:07:24"
+    },
+    {
+      "session_id": "s00737",
+      "user_id": "u0189",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-11-26T05:53:45"
+    },
+    {
+      "session_id": "s00738",
+      "user_id": "u0201",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "email",
+      "session_start": "2025-10-28T13:08:48"
+    },
+    {
+      "session_id": "s00739",
+      "user_id": "u0210",
+      "device": "ios",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-12-30T19:52:25"
+    },
+    {
+      "session_id": "s00740",
+      "user_id": "u0145",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-10-18T19:15:38"
+    },
+    {
+      "session_id": "s00741",
+      "user_id": "u0175",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "email",
+      "session_start": "2025-12-31T21:17:26"
+    },
+    {
+      "session_id": "s00742",
+      "user_id": "u0182",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-12-21T01:01:37"
+    },
+    {
+      "session_id": "s00743",
+      "user_id": "u0178",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-12-05T16:09:05"
+    },
+    {
+      "session_id": "s00744",
+      "user_id": "u0128",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-10-24T19:57:00"
+    },
+    {
+      "session_id": "s00745",
+      "user_id": "u0065",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-12-16T22:40:55"
+    },
+    {
+      "session_id": "s00746",
+      "user_id": "u0097",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-11-16T20:41:52"
+    },
+    {
+      "session_id": "s00747",
+      "user_id": "u0150",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-12-29T23:54:03"
+    },
+    {
+      "session_id": "s00748",
+      "user_id": "u0236",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-10-04T21:40:08"
+    },
+    {
+      "session_id": "s00749",
+      "user_id": "u0203",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "social",
+      "session_start": "2025-11-27T23:42:02"
+    },
+    {
+      "session_id": "s00750",
+      "user_id": "u0164",
+      "device": "android",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-12-04T04:19:22"
+    },
+    {
+      "session_id": "s00751",
+      "user_id": "u0171",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-10-05T15:13:07"
+    },
+    {
+      "session_id": "s00752",
+      "user_id": "u0145",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-12-13T09:52:40"
+    },
+    {
+      "session_id": "s00753",
+      "user_id": "u0085",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "organic",
+      "session_start": "2025-10-10T21:46:11"
+    },
+    {
+      "session_id": "s00754",
+      "user_id": "u0067",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-11-24T12:13:08"
+    },
+    {
+      "session_id": "s00755",
+      "user_id": "u0149",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-11-13T14:44:21"
+    },
+    {
+      "session_id": "s00756",
+      "user_id": "u0096",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-12-07T08:50:07"
+    },
+    {
+      "session_id": "s00757",
+      "user_id": "u0129",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-11-17T04:56:17"
+    },
+    {
+      "session_id": "s00758",
+      "user_id": "u0027",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-10-12T14:27:40"
+    },
+    {
+      "session_id": "s00759",
+      "user_id": "u0213",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-10-31T14:45:25"
+    },
+    {
+      "session_id": "s00760",
+      "user_id": "u0088",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-11-20T22:17:08"
+    },
+    {
+      "session_id": "s00761",
+      "user_id": "u0124",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-11-12T21:00:02"
+    },
+    {
+      "session_id": "s00762",
+      "user_id": "u0185",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-10-07T20:31:39"
+    },
+    {
+      "session_id": "s00763",
+      "user_id": "u0077",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "organic",
+      "session_start": "2025-10-03T12:37:37"
+    },
+    {
+      "session_id": "s00764",
+      "user_id": "u0218",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "organic",
+      "session_start": "2025-12-06T01:50:56"
+    },
+    {
+      "session_id": "s00765",
+      "user_id": "u0205",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "referral",
+      "session_start": "2025-11-20T10:21:10"
+    },
+    {
+      "session_id": "s00766",
+      "user_id": "u0045",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-11-24T16:32:33"
+    },
+    {
+      "session_id": "s00767",
+      "user_id": "u0110",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "email",
+      "session_start": "2025-12-01T11:26:52"
+    },
+    {
+      "session_id": "s00768",
+      "user_id": "u0048",
+      "device": "android",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-11-08T17:46:25"
+    },
+    {
+      "session_id": "s00769",
+      "user_id": "u0008",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "referral",
+      "session_start": "2025-11-13T23:35:08"
+    },
+    {
+      "session_id": "s00770",
+      "user_id": "u0152",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-12-08T18:09:10"
+    },
+    {
+      "session_id": "s00771",
+      "user_id": "u0055",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-11-26T09:19:05"
+    },
+    {
+      "session_id": "s00772",
+      "user_id": "u0027",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "ads",
+      "session_start": "2025-11-01T23:35:59"
+    },
+    {
+      "session_id": "s00773",
+      "user_id": "u0051",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "ads",
+      "session_start": "2025-12-05T10:50:51"
+    },
+    {
+      "session_id": "s00774",
+      "user_id": "u0221",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "ads",
+      "session_start": "2025-11-28T07:02:34"
+    },
+    {
+      "session_id": "s00775",
+      "user_id": "u0100",
+      "device": "web",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-10-12T10:10:48"
+    },
+    {
+      "session_id": "s00776",
+      "user_id": "u0090",
+      "device": "ios",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-11-30T06:33:33"
+    },
+    {
+      "session_id": "s00777",
+      "user_id": "u0045",
+      "device": "web",
+      "country": "Ghana",
+      "traffic_source": "ads",
+      "session_start": "2025-12-29T12:41:08"
+    },
+    {
+      "session_id": "s00778",
+      "user_id": "u0158",
+      "device": "web",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-10-31T17:46:32"
+    },
+    {
+      "session_id": "s00779",
+      "user_id": "u0031",
+      "device": "android",
+      "country": "Tanzania",
+      "traffic_source": "organic",
+      "session_start": "2025-10-19T02:31:28"
+    },
+    {
+      "session_id": "s00780",
+      "user_id": "u0096",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-11-08T01:11:06"
+    },
+    {
+      "session_id": "s00781",
+      "user_id": "u0108",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-11-07T14:06:32"
+    },
+    {
+      "session_id": "s00782",
+      "user_id": "u0109",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "social",
+      "session_start": "2025-12-07T15:48:56"
+    },
+    {
+      "session_id": "s00783",
+      "user_id": "u0236",
+      "device": "web",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-10-17T12:49:29"
+    },
+    {
+      "session_id": "s00784",
+      "user_id": "u0126",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-31T21:01:28"
+    },
+    {
+      "session_id": "s00785",
+      "user_id": "u0216",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-12-24T08:48:46"
+    },
+    {
+      "session_id": "s00786",
+      "user_id": "u0092",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-20T06:40:56"
+    },
+    {
+      "session_id": "s00787",
+      "user_id": "u0209",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "social",
+      "session_start": "2025-12-03T17:45:46"
+    },
+    {
+      "session_id": "s00788",
+      "user_id": "u0127",
+      "device": "ios",
+      "country": "Ghana",
+      "traffic_source": "email",
+      "session_start": "2025-11-10T16:29:20"
+    },
+    {
+      "session_id": "s00789",
+      "user_id": "u0182",
+      "device": "ios",
+      "country": "Rwanda",
+      "traffic_source": "referral",
+      "session_start": "2025-10-09T08:38:11"
+    },
+    {
+      "session_id": "s00790",
+      "user_id": "u0145",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "referral",
+      "session_start": "2025-10-29T16:37:07"
+    },
+    {
+      "session_id": "s00791",
+      "user_id": "u0009",
+      "device": "ios",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-10-29T08:39:02"
+    },
+    {
+      "session_id": "s00792",
+      "user_id": "u0044",
+      "device": "ios",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-11-23T16:57:17"
+    },
+    {
+      "session_id": "s00793",
+      "user_id": "u0131",
+      "device": "android",
+      "country": "Nigeria",
+      "traffic_source": "organic",
+      "session_start": "2025-10-27T08:13:35"
+    },
+    {
+      "session_id": "s00794",
+      "user_id": "u0199",
+      "device": "web",
+      "country": "South Africa",
+      "traffic_source": "ads",
+      "session_start": "2025-11-22T23:03:09"
+    },
+    {
+      "session_id": "s00795",
+      "user_id": "u0211",
+      "device": "android",
+      "country": "South Africa",
+      "traffic_source": "email",
+      "session_start": "2025-11-23T09:05:43"
+    },
+    {
+      "session_id": "s00796",
+      "user_id": "u0056",
+      "device": "ios",
+      "country": "Kenya",
+      "traffic_source": "referral",
+      "session_start": "2025-10-30T05:42:43"
+    },
+    {
+      "session_id": "s00797",
+      "user_id": "u0224",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "ads",
+      "session_start": "2025-11-04T04:14:35"
+    },
+    {
+      "session_id": "s00798",
+      "user_id": "u0221",
+      "device": "android",
+      "country": "Rwanda",
+      "traffic_source": "organic",
+      "session_start": "2025-12-15T15:21:09"
+    },
+    {
+      "session_id": "s00799",
+      "user_id": "u0208",
+      "device": "android",
+      "country": "Uganda",
+      "traffic_source": "social",
+      "session_start": "2025-12-07T05:47:51"
+    },
+    {
+      "session_id": "s00800",
+      "user_id": "u0090",
+      "device": "web",
+      "country": "Nigeria",
+      "traffic_source": "email",
+      "session_start": "2025-10-17T10:45:54"
+    }
+  ]
+}
